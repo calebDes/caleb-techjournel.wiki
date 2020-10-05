@@ -1,0 +1,1 @@
+I order to gain access to root through ssh if it is not given is to first do nano /etc/ssh/sshd_config then go through the file untill you see the line "permitrootlogin yes" go to this line and make it this "#permitrootlogin yes" then exit the nano and restart the sshd by "service sshd restart"
