@@ -1,0 +1,1 @@
+Look at previous tech journals and see what i did or important thinks i mentioned. Go over previous labs and look at the steps to get a reminder. Look at resources given on canvas that might be useful.
