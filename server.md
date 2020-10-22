@@ -1,0 +1,1 @@
+I went on to the DNS, then went into active directory users and computers and then added a folder  I then left clicked on it and I clicked delegate control and I gave control to the sales-users group.
